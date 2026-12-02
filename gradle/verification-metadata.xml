@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="intake-grader" version="0.1.0">
-         <artifact name="intake-grader-0.1.0.jar"><sha256 value="1fa45e53a77d961da91cdc4b8378b066cd8032c0d76f68734b5abe40f288334f"/></artifact>
+      <component group="dev.codeblvd" name="intake-grader" version="0.1.1">
+         <artifact name="intake-grader-0.1.1.jar"><sha256 value="65a4ae91a41b9dbd4a0c8d792c504e4beaa383aebfc7319b8354ec5131c70bad"/></artifact>
       </component>
    </components>
 </verification-metadata>
